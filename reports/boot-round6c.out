@@ -1,0 +1,10 @@
+testrun/boot_min_env.sh: line 17: reports/boot-round6c.log: No such file or directory
+testrun/boot_min_env.sh: line 18: reports/boot-round6c.log: No such file or directory
+run rc=1  log=reports/boot-round6c.log  行数=
+--- mods/ 内容 ---
+00-under-test.jar
+geckolib-forge-1.20.1-4.8.5.jar
+--- JarInJar / playeranimator ---
+grep: reports/boot-round6c.log: No such file or directory
+--- 开服结果 / 异常 ---
+grep: reports/boot-round6c.log: No such file or directory

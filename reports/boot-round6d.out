@@ -1,0 +1,18 @@
+run rc=0  log=../reports/boot-round6d.log  行数=102
+--- mods/ 内容 ---
+00-under-test.jar
+geckolib-forge-1.20.1-4.8.5.jar
+--- JarInJar / playeranimator ---
+10:[12:05:33] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+--- 开服结果 / 异常 ---
+6:[12:05:33] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/mod/testrun/libraries/net/minecraftforge/fmlcore/1.20.1-47.4.0/fmlcore-1.20.1-47.4.0.jar is missing mods.toml file
+7:[12:05:33] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/mod/testrun/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.4.0/javafmllanguage-1.20.1-47.4.0.jar is missing mods.toml file
+8:[12:05:33] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/mod/testrun/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.4.0/lowcodelanguage-1.20.1-47.4.0.jar is missing mods.toml file
+9:[12:05:33] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/mod/testrun/libraries/net/minecraftforge/mclanguage/1.20.1-47.4.0/mclanguage-1.20.1-47.4.0.jar is missing mods.toml file
+51:[12:05:47] [Server thread/INFO] [minecraft/DedicatedServer]: Done (2.736s)! For help, type "help"
+54:[12:05:48] [Server thread/ERROR] [ne.mi.ev.EventBus/EVENTBUS]: Exception caught during firing event: 无法获取服务器 IP 地址
+59:java.lang.RuntimeException: 无法获取服务器 IP 地址
+70:Caused by: java.lang.RuntimeException: 非法IP: 110.42.44.163:25565本模组暂时停更,请不要联系我们进行添加白名单,这段时间中，请使用局域网进行联机
+74:[12:05:48] [Server thread/ERROR] [minecraft/MinecraftServer]: Encountered an unexpected exception
+75:java.lang.RuntimeException: 无法获取服务器 IP 地址
+86:Caused by: java.lang.RuntimeException: 非法IP: 110.42.44.163:25565本模组暂时停更,请不要联系我们进行添加白名单,这段时间中，请使用局域网进行联机
